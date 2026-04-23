@@ -21,3 +21,6 @@ class CompanySerializer(serializers.ModelSerializer):
         if "test" in value.lower():
             raise serializers.ValidationError("Invalid company name")
         return value
+
+
+# PR test change
