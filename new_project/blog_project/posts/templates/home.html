@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Posts</h2>
+    <a href="/add/">Add Post</a>
+    <table border="1">
+        <tr>
+            <td>Title</td>
+            <td>content</td>
+            <td>Author</td>
+        </tr>
+        {% for p in posts %}
+        <tr>
+            <td>{{p.title}}</td>
+            <td>{{p.Author}}</td>
+            <td><a href="/delete/{{p.id}}/"></a></a></td>
+        </tr>
+        {% endfor %}
+        
+
+    </table>
+</body>
+</html>
